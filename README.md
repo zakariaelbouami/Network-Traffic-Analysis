@@ -41,7 +41,7 @@ The objective is to understand network protocols, analyze network communications
 ## 5. Project Structure
 
 ```text
-Projet-02-Network-Traffic-Analysis/
+Network-Traffic-Analysis/
 ├── captures/
 ├── screenshots/
 ├── analyses/
