@@ -1,0 +1,14 @@
+# Original network captures - private
+captures/
+*.pcap
+*.pcapng
+
+# macOS files
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Original analysis reports - private
+analyses/
